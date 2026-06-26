@@ -1,0 +1,8 @@
+@layer theme, base, primevue, utilities;
+
+@import "tailwindcss";
+
+@theme {
+  --color-blue-primary: #101828;
+  --color-blue-secondary: #2b7fff;
+}
